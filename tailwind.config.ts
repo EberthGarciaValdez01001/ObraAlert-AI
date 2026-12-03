@@ -12,6 +12,7 @@ const config: Config = {
         steel: "#5C5F58",
         line: "#C9C6BC",
         safety: "#C9400F",
+        "safety-light": "#F07A45",
         blueprint: "#1D3B53",
         critical: "#A61B1B",
         high: "#C4551A",

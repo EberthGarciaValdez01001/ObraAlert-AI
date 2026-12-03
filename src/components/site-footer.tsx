@@ -23,17 +23,17 @@ export function SiteFooter() {
           </p>
           <ul className="mt-3 space-y-2 text-sm">
             <li>
-              <Link href="/incidencias" className="text-paper/80 hover:text-safety">
+              <Link href="/incidencias" className="text-paper/80 hover:text-safety-light">
                 Incidencias
               </Link>
             </li>
             <li>
-              <Link href="/incidencias/nueva" className="text-paper/80 hover:text-safety">
+              <Link href="/incidencias/nueva" className="text-paper/80 hover:text-safety-light">
                 Reportar incidencia
               </Link>
             </li>
             <li>
-              <Link href="/arquitectura" className="text-paper/80 hover:text-safety">
+              <Link href="/arquitectura" className="text-paper/80 hover:text-safety-light">
                 Arquitectura y agentes
               </Link>
             </li>

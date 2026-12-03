@@ -355,12 +355,12 @@ export default function DashboardPage() {
                   },
                 ].map((step, index) => (
                   <li key={step.title} className="flex gap-3">
-                    <span className="mt-0.5 font-mono text-[10px] text-safety">
+                    <span className="mt-0.5 font-mono text-[10px] text-safety-light">
                       0{index + 1}
                     </span>
                     <div>
                       <p className="flex items-center gap-2 text-sm font-semibold">
-                        <step.icon className="h-4 w-4 text-safety" />
+                        <step.icon className="h-4 w-4 text-safety-light" />
                         {step.title}
                       </p>
                       <p className="mt-1 text-[13px] leading-snug text-paper/65">{step.text}</p>
@@ -370,7 +370,7 @@ export default function DashboardPage() {
               </ol>
               <Link
                 href="/arquitectura"
-                className="mt-5 inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-safety hover:text-white"
+                className="mt-5 inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-safety-light hover:text-white"
               >
                 Ver arquitectura y contratos
                 <ArrowUpRight className="h-3.5 w-3.5" />
